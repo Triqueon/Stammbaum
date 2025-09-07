@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "Max Mustermann",
+    "birth_date": "1980-05-15",
+    "parents": [2, 3],
+    "children": [4, 5],
+    "current_partner": 6,
+    "past_partners": [],
+    "address": "Musterstraße 1, 12345 Berlin",
+    "email": "max@example.com"
+  },
+  {
+    "id": 2,
+    "name": "Peter Mustermann",
+    "birth_date": "1950-03-20",
+    "parents": [],
+    "children": [1],
+    "current_partner": 3,
+    "past_partners": [],
+    "address": "Alte Straße 5, 54321 München",
+    "email": "peter@example.com"
+  }
+]

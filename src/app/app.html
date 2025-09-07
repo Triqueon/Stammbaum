@@ -1,0 +1,24 @@
+<div class="app-container">
+  <div class="controls">
+    <input
+      type="file"
+      accept=".json"
+      (change)="onFileSelected($event)"
+      #fileInput
+      style="display: none"
+    />
+    <button (click)="fileInput.click()" class="load-button">JSON Daten laden</button>
+    <span *ngIf="loadedPersonsCount > 0" class="person-count">
+      {{ loadedPersonsCount }} Personen geladen
+    </span>
+  </div>
+
+  <app-map (personClicked)="onPersonClicked($event)"></app-map>
+
+  <app-person-overlay
+    *ngIf="selectedPerson"
+    [person]="selectedPerson"
+    (closeOverlay)="closeOverlay()"
+    (personSelected)="onPersonSelected($event)"
+  ></app-person-overlay>
+</div>
